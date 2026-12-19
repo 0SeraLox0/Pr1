@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кликер — Практическая работа 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header class="game-header">
+      <h1>Кликер</h1>
+      <p class="instruction">
+        Нажимай на большую кнопку, чтобы зарабатывать очки.
+        Покупай улучшения, ускоряй прогресс и открывай достижения!
+      </p>
+    </header>
+
+    <section class="score-panel" aria-live="polite">
+      <span class="score-label">Очки</span>
+      <div id="score" class="score">0</div>
+    </section>
+
+    <section class="action-area">
+      <button id="click-btn" class="click-btn" type="button">
+        <span class="click-btn-text">Кликнуть</span>
+        <span id="click-power-badge" class="click-btn-sub">+1 за клик</span>
+      </button>
+    </section>
+
+    <section class="stats-grid" aria-label="Статистика игры">
+      <div class="stat-card">
+        <span class="stat-label">Всего кликов</span>
+        <span id="total-clicks" class="stat-value">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Сила клика</span>
+        <span id="click-power" class="stat-value">1</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Очков в сек.</span>
+        <span id="auto-power" class="stat-value">0</span>
+      </div>
+    </section>
+
+    <section class="upgrades-section" aria-label="Улучшения">
+      <h2 class="section-title">Улучшения</h2>
+
+      <button id="upgrade-btn" class="upgrade-btn" type="button" disabled>
+        <div class="upgrade-info">
+          <span class="upgrade-name">Улучшение клика</span>
+          <span class="upgrade-desc">+1 к силе каждого клика</span>
+        </div>
+        <span id="upgrade-cost" class="upgrade-cost">10 очков</span>
+      </button>
+
+      <button id="auto-upgrade-btn" class="upgrade-btn" type="button" disabled>
+        <div class="upgrade-info">
+          <span class="upgrade-name">Автоклик</span>
+          <span class="upgrade-desc">+1 очко каждую секунду</span>
+        </div>
+        <span id="auto-upgrade-cost" class="upgrade-cost">25 очков</span>
+      </button>
+    </section>
+
+    <div id="achievements-container" class="achievements-container" aria-live="polite"></div>
+
+    <footer class="game-footer">
+      <span class="save-hint">Прогресс сохраняется автоматически</span>
+      <button id="reset-btn" class="reset-btn" type="button">Сбросить прогресс</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
